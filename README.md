@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+> With navigation: [README.enriched.md](README.enriched.md)
+
 First, run the development server:
 
 ```bash
